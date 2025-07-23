@@ -1,0 +1,717 @@
+java.lang.NullPointerException
+	at gui.window.config.ChooseBookYearJournalWindow.<init>(ChooseBookYearJournalWindow.java:39)
+	at gui.window.config.LoginWindow.open(LoginWindow.java:77)
+	at MainWindow.initGUIAndConfig(MainWindow.java:71)
+	at MainWindow.main(MainWindow.java:30)
+java.lang.NullPointerException
+	at gui.window.config.ChooseBookYearJournalWindow.<init>(ChooseBookYearJournalWindow.java:39)
+	at gui.window.config.LoginWindow.open(LoginWindow.java:77)
+	at MainWindow.initGUIAndConfig(MainWindow.java:71)
+	at MainWindow.main(MainWindow.java:30)
+java.lang.NullPointerException
+	at gui.window.config.ChooseBookYearJournalWindow.<init>(ChooseBookYearJournalWindow.java:39)
+	at gui.window.config.LoginWindow.open(LoginWindow.java:77)
+	at MainWindow.initGUIAndConfig(MainWindow.java:71)
+	at MainWindow.main(MainWindow.java:30)
+Client Max Vitaal NR 4
+Adress: de Deel 12, Emmeloord NL
+Info: booking account: 700000; Vat type: 4
+
+
+------------------------------------------------------
+Het document nummer is ongeldig. Het document nummer dient tevens oplopend te zijn en dient opeenvolgend te zijn met het laatste document nummer van het dagboek.Error log, created upon failing of uploading this booking:
+Booking for Cartagena Bvba with number: 35
+date: 21/8/2014; expiry date: 5/9/2014 perdiod: 201408
+reference: 3718
+total amount: 127,40 Euro
+
+Line;
+base amount: 15,00 Euro; vat amount: 0,00 Euro
+comment: Shipping and Handling; Tousergo - Self Confort
+Line;
+base amount: 97,90 Euro; vat amount: 0,00 Euro
+comment: 3718; Tousergo - Self Confort
+Line;
+base amount: 14,50 Euro; vat amount: 0,00 Euro
+comment: 3718; Tousergo - Self Confort
+
+
+
+Booking for Max Vitaal with number: 36
+date: 21/8/2014; expiry date: 5/9/2014 perdiod: 201408
+reference: bestelling M. Prins 31.7
+total amount: 12,01 Euro
+
+Line;
+base amount: 10,00 Euro; vat amount: 0,00 Euro
+comment: Shipping and Handling; Max Vitaal
+Line;
+base amount: 2,01 Euro; vat amount: 0,00 Euro
+comment: bestelling M. Prins 31.7; Max Vitaal
+
+
+
+Booking for Thuiszorgwinkel hq Leuven with number: 37
+date: 21/8/2014; expiry date: 20/9/2014 perdiod: 201408
+reference: commande M. Lapierre 11.8
+total amount: 1634,61 Euro
+
+Line;
+base amount: 30,00 Euro; vat amount: 0,00 Euro
+comment: Shipping and Handling; Cap Vital Sante Lyon - Sante et reconfort
+Line;
+base amount: 1604,61 Euro; vat amount: 0,00 Euro
+comment: commande M. Lapierre 11.8; Cap Vital Sante Lyon - Sante et reconfort
+
+
+
+------------------------------------------------------
+Het document nummer is ongeldig. Het document nummer dient tevens oplopend te zijn en dient opeenvolgend te zijn met het laatste document nummer van het dagboek.Error log, created upon failing of uploading this booking:
+Booking for Thuiszorgwinkel hq Leuven with number: 46
+date: 21/8/2014; expiry date: 20/9/2014 perdiod: 201408
+reference: commande M. Lapierre 11.8
+total amount: 1634,61 Euro
+
+Line;
+base amount: 30,00 Euro; vat amount: 0,00 Euro
+comment: Shipping and Handling; Cap Vital Sante Lyon - Sante et reconfort
+Line;
+base amount: 1604,61 Euro; vat amount: 0,00 Euro
+comment: commande M. Lapierre 11.8; Cap Vital Sante Lyon - Sante et reconfort
+
+
+
+Booking for Cartagena Bvba with number: 44
+date: 21/8/2014; expiry date: 5/9/2014 perdiod: 201408
+reference: 3718
+total amount: 127,40 Euro
+
+Line;
+base amount: 15,00 Euro; vat amount: 0,00 Euro
+comment: Shipping and Handling; Tousergo - Self Confort
+Line;
+base amount: 97,90 Euro; vat amount: 0,00 Euro
+comment: 3718; Tousergo - Self Confort
+Line;
+base amount: 14,50 Euro; vat amount: 0,00 Euro
+comment: 3718; Tousergo - Self Confort
+
+
+
+Booking for Max Vitaal with number: 45
+date: 21/8/2014; expiry date: 5/9/2014 perdiod: 201408
+reference: bestelling M. Prins 31.7
+total amount: 12,01 Euro
+
+Line;
+base amount: 10,00 Euro; vat amount: 0,00 Euro
+comment: Shipping and Handling; Max Vitaal
+Line;
+base amount: 2,01 Euro; vat amount: 0,00 Euro
+comment: bestelling M. Prins 31.7; Max Vitaal
+
+
+
+------------------------------------------------------
+Het document nummer is ongeldig. Het document nummer dient tevens oplopend te zijn en dient opeenvolgend te zijn met het laatste document nummer van het dagboek.Error log, created upon failing of uploading this booking:
+Booking for Thuiszorgwinkel hq Leuven with number: 46
+date: 21/8/2014; expiry date: 20/9/2014 perdiod: 201408
+reference: commande M. Lapierre 11.8
+total amount: 1634,61 Euro
+
+Line;
+base amount: 30,00 Euro; vat amount: 0,00 Euro
+comment: Shipping and Handling; Cap Vital Sante Lyon - Sante et reconfort
+Line;
+base amount: 1604,61 Euro; vat amount: 0,00 Euro
+comment: commande M. Lapierre 11.8; Cap Vital Sante Lyon - Sante et reconfort
+
+
+
+Booking for Cartagena Bvba with number: 44
+date: 21/8/2014; expiry date: 5/9/2014 perdiod: 201408
+reference: 3718
+total amount: 127,40 Euro
+
+Line;
+base amount: 15,00 Euro; vat amount: 0,00 Euro
+comment: Shipping and Handling; Tousergo - Self Confort
+Line;
+base amount: 97,90 Euro; vat amount: 0,00 Euro
+comment: 3718; Tousergo - Self Confort
+Line;
+base amount: 14,50 Euro; vat amount: 0,00 Euro
+comment: 3718; Tousergo - Self Confort
+
+
+
+Booking for Max Vitaal with number: 45
+date: 21/8/2014; expiry date: 5/9/2014 perdiod: 201408
+reference: bestelling M. Prins 31.7
+total amount: 12,01 Euro
+
+Line;
+base amount: 10,00 Euro; vat amount: 0,00 Euro
+comment: Shipping and Handling; Max Vitaal
+Line;
+base amount: 2,01 Euro; vat amount: 0,00 Euro
+comment: bestelling M. Prins 31.7; Max Vitaal
+
+
+
+Thu Apr 16 15:55:54 CEST 2015Client Mediotheek Bond Moyson NR 67
+Adress: , null   
+Info: booking account: 0; Vat type: 1
+
+
+Client Apotheek Bobbaers NR 144
+Adress: DONKSESTEENWEG 242, Brasschaat BE
+Info: booking account: 700000; Vat type: 1
+
+
+Client Max Vitaal NR 147
+Adress: de Deel 12, Emmeloord NL
+Info: booking account: 700400; Vat type: 4
+
+
+Booking for Thuiszorgwinkel hq Midden Vlaanderen CVBA with number: 5
+date: 21/8/2014; expiry date: 5/9/2014 perdiod: 201408
+reference: 3718
+total amount: 127.40 Euro
+
+Line;
+base amount: 15.00 Euro; vat amount: 0.00 Euro
+comment: Shipping and Handling; Tousergo - Self Confort
+Line;
+base amount: 97.90 Euro; vat amount: 0.00 Euro
+comment: 3718; Tousergo - Self Confort
+Line;
+base amount: 14.50 Euro; vat amount: 0.00 Euro
+comment: 3718; Tousergo - Self Confort
+
+
+
+Booking for Max Vitaal with number: 6
+date: 21/8/2014; expiry date: 5/9/2014 perdiod: 201408
+reference: bestelling M. Prins 31.7
+total amount: 12.01 Euro
+
+Line;
+base amount: 10.00 Euro; vat amount: 0.00 Euro
+comment: Shipping and Handling; Max Vitaal
+Line;
+base amount: 2.01 Euro; vat amount: 0.00 Euro
+comment: bestelling M. Prins 31.7; Max Vitaal
+
+
+
+Booking for Cap Autonomie hq with number: 7
+date: 21/8/2014; expiry date: 20/9/2014 perdiod: 201408
+reference: commande M. Lapierre 11.8
+total amount: 1634.61 Euro
+
+Line;
+base amount: 30.00 Euro; vat amount: 0.00 Euro
+comment: Shipping and Handling; Cap Vital Sante Lyon - Sante et reconfort
+Line;
+base amount: 1604.61 Euro; vat amount: 0.00 Euro
+comment: commande M. Lapierre 11.8; Cap Vital Sante Lyon - Sante et reconfort
+
+
+
+Thu Apr 16 16:00:34 CEST 2015Client Tousergo - Self Confort NR 147
+Adress: 93 Avenue d'Amsterdam Zac Ravennes les Francs, Bondues FR
+Info: booking account: 700100; Vat type: 4
+
+
+Client Apotheek Bobbaers NR 67
+Adress: DONKSESTEENWEG 242, Brasschaat BE
+Info: booking account: 700000; Vat type: 1
+
+
+Client Mediotheek Bond Moyson NR 144
+Adress: , null   
+Info: booking account: 0; Vat type: 1
+
+
+Booking for Tousergo - Self Confort with number: 5
+date: 21/8/2014; expiry date: 5/9/2014 perdiod: 201408
+reference: 3718
+total amount: 127.40 Euro
+
+Line;
+base amount: 15.00 Euro; vat amount: 0.00 Euro
+comment: Shipping and Handling; Tousergo - Self Confort
+Line;
+base amount: 97.90 Euro; vat amount: 0.00 Euro
+comment: 3718; Tousergo - Self Confort
+Line;
+base amount: 14.50 Euro; vat amount: 0.00 Euro
+comment: 3718; Tousergo - Self Confort
+
+
+
+Booking for  Blessurotheek - Roobrouck with number: 6
+date: 21/8/2014; expiry date: 5/9/2014 perdiod: 201408
+reference: bestelling M. Prins 31.7
+total amount: 12.01 Euro
+
+Line;
+base amount: 10.00 Euro; vat amount: 0.00 Euro
+comment: Shipping and Handling; Max Vitaal
+Line;
+base amount: 2.01 Euro; vat amount: 0.00 Euro
+comment: bestelling M. Prins 31.7; Max Vitaal
+
+
+
+Booking for Cap Autonomie hq with number: 7
+date: 21/8/2014; expiry date: 20/9/2014 perdiod: 201408
+reference: commande M. Lapierre 11.8
+total amount: 1634.61 Euro
+
+Line;
+base amount: 30.00 Euro; vat amount: 0.00 Euro
+comment: Shipping and Handling; Cap Vital Sante Lyon - Sante et reconfort
+Line;
+base amount: 1604.61 Euro; vat amount: 0.00 Euro
+comment: commande M. Lapierre 11.8; Cap Vital Sante Lyon - Sante et reconfort
+
+
+
+Thu Apr 16 16:08:02 CEST 2015Client Cap Vital Sante Lyon - Sante et reconfort NR 147
+Adress: 110 Avenue Paul Santy, Lyon FR
+Info: booking account: 700100; Vat type: 4
+
+
+Client Mediotheek Bond Moyson NR 67
+Adress: , null   
+Info: booking account: 0; Vat type: 1
+
+
+Client Apotheek Bobbaers NR 144
+Adress: DONKSESTEENWEG 242, Brasschaat BE
+Info: booking account: 700000; Vat type: 1
+
+
+Booking for Acomodo - Qualiadapte with number: 5
+date: 21/8/2014; expiry date: 5/9/2014 perdiod: 201408
+reference: 3718
+total amount: 127.40 Euro
+
+Line;
+base amount: 15.00 Euro; vat amount: 0.00 Euro
+comment: Shipping and Handling; Tousergo - Self Confort
+Line;
+base amount: 97.90 Euro; vat amount: 0.00 Euro
+comment: 3718; Tousergo - Self Confort
+Line;
+base amount: 14.50 Euro; vat amount: 0.00 Euro
+comment: 3718; Tousergo - Self Confort
+
+
+
+Booking for  Blessurotheek - Roobrouck with number: 6
+date: 21/8/2014; expiry date: 5/9/2014 perdiod: 201408
+reference: bestelling M. Prins 31.7
+total amount: 12.01 Euro
+
+Line;
+base amount: 10.00 Euro; vat amount: 0.00 Euro
+comment: Shipping and Handling; Max Vitaal
+Line;
+base amount: 2.01 Euro; vat amount: 0.00 Euro
+comment: bestelling M. Prins 31.7; Max Vitaal
+
+
+
+Booking for Cap Vital Sante Lyon - Sante et reconfort with number: 7
+date: 21/8/2014; expiry date: 20/9/2014 perdiod: 201408
+reference: commande M. Lapierre 11.8
+total amount: 1634.61 Euro
+
+Line;
+base amount: 30.00 Euro; vat amount: 0.00 Euro
+comment: Shipping and Handling; Cap Vital Sante Lyon - Sante et reconfort
+Line;
+base amount: 1604.61 Euro; vat amount: 0.00 Euro
+comment: commande M. Lapierre 11.8; Cap Vital Sante Lyon - Sante et reconfort
+
+
+
+Thu Apr 16 16:12:00 CEST 2015Client Mediotheek Bond Moyson NR 67
+Adress: , null   
+Info: booking account: 0; Vat type: 1
+
+
+Client Apotheek Bobbaers NR 144
+Adress: DONKSESTEENWEG 242, Brasschaat BE
+Info: booking account: 700000; Vat type: 1
+
+
+Booking for Acomodo - Qualiadapte with number: 5
+date: 21/8/2014; expiry date: 5/9/2014 perdiod: 201408
+reference: 3718
+total amount: 127.40 Euro
+
+Line;
+base amount: 15.00 Euro; vat amount: 0.00 Euro
+comment: Shipping and Handling; Tousergo - Self Confort
+Line;
+base amount: 97.90 Euro; vat amount: 0.00 Euro
+comment: 3718; Tousergo - Self Confort
+Line;
+base amount: 14.50 Euro; vat amount: 0.00 Euro
+comment: 3718; Tousergo - Self Confort
+
+
+
+Booking for  Blessurotheek - Roobrouck with number: 6
+date: 21/8/2014; expiry date: 5/9/2014 perdiod: 201408
+reference: bestelling M. Prins 31.7
+total amount: 12.01 Euro
+
+Line;
+base amount: 10.00 Euro; vat amount: 0.00 Euro
+comment: Shipping and Handling; Max Vitaal
+Line;
+base amount: 2.01 Euro; vat amount: 0.00 Euro
+comment: bestelling M. Prins 31.7; Max Vitaal
+
+
+
+Booking for  Blessurotheek - Roobrouck with number: 7
+date: 21/8/2014; expiry date: 20/9/2014 perdiod: 201408
+reference: commande M. Lapierre 11.8
+total amount: 1634.61 Euro
+
+Line;
+base amount: 30.00 Euro; vat amount: 0.00 Euro
+comment: Shipping and Handling; Cap Vital Sante Lyon - Sante et reconfort
+Line;
+base amount: 1604.61 Euro; vat amount: 0.00 Euro
+comment: commande M. Lapierre 11.8; Cap Vital Sante Lyon - Sante et reconfort
+
+
+
+Thu Apr 16 16:13:50 CEST 2015Client Max Vitaal NR 151
+Adress: de Deel 12, Emmeloord NL
+Info: booking account: 700400; Vat type: 4
+
+
+Client Apotheek Bobbaers NR 67
+Adress: DONKSESTEENWEG 242, Brasschaat BE
+Info: booking account: 700000; Vat type: 1
+
+
+Client Mediotheek Bond Moyson NR 144
+Adress: , null   
+Info: booking account: 0; Vat type: 1
+
+
+Client Tousergo - Self Confort NR 147
+Adress: 93 Avenue d'Amsterdam Zac Ravennes les Francs, Bondues FR
+Info: booking account: 700100; Vat type: 4
+
+
+Booking for Tousergo - Self Confort with number: 5
+date: 21/8/2014; expiry date: 5/9/2014 perdiod: 201408
+reference: 3718
+total amount: 127.40 Euro
+
+Line;
+base amount: 15.00 Euro; vat amount: 0.00 Euro
+comment: Shipping and Handling; Tousergo - Self Confort
+Line;
+base amount: 97.90 Euro; vat amount: 0.00 Euro
+comment: 3718; Tousergo - Self Confort
+Line;
+base amount: 14.50 Euro; vat amount: 0.00 Euro
+comment: 3718; Tousergo - Self Confort
+
+
+
+Booking for Max Vitaal with number: 6
+date: 21/8/2014; expiry date: 5/9/2014 perdiod: 201408
+reference: bestelling M. Prins 31.7
+total amount: 12.01 Euro
+
+Line;
+base amount: 10.00 Euro; vat amount: 0.00 Euro
+comment: Shipping and Handling; Max Vitaal
+Line;
+base amount: 2.01 Euro; vat amount: 0.00 Euro
+comment: bestelling M. Prins 31.7; Max Vitaal
+
+
+
+Booking for  Blessurotheek - Roobrouck with number: 7
+date: 21/8/2014; expiry date: 20/9/2014 perdiod: 201408
+reference: commande M. Lapierre 11.8
+total amount: 1634.61 Euro
+
+Line;
+base amount: 30.00 Euro; vat amount: 0.00 Euro
+comment: Shipping and Handling; Cap Vital Sante Lyon - Sante et reconfort
+Line;
+base amount: 1604.61 Euro; vat amount: 0.00 Euro
+comment: commande M. Lapierre 11.8; Cap Vital Sante Lyon - Sante et reconfort
+
+
+
+Wed Jun 07 12:23:30 CEST 2017java.lang.ArrayIndexOutOfBoundsException: 1
+	at io.FileHandler.cacheCSVMapping(FileHandler.java:107)
+	at salestoaccountinglogic.SToAClient.init(SToAClient.java:175)
+	at salestoaccountinglogic.SToAConfig.init(SToAConfig.java:6)
+	at gui.window.main.MainWindow.initGUIAndConfig(MainWindow.java:66)
+	at gui.window.main.MainWindow.main(MainWindow.java:32)
+Sat Sep 16 15:15:49 CEST 2017java.lang.NullPointerException
+	at gui.window.config.ChooseBookYearJournalWindow.<init>(ChooseBookYearJournalWindow.java:38)
+	at gui.window.config.LoginWindow.open(LoginWindow.java:75)
+	at gui.window.main.MainWindow.initGUIAndConfig(MainWindow.java:81)
+	at gui.window.main.MainWindow.main(MainWindow.java:32)
+Thu Nov 26 16:37:20 CET 2020{"errorCode":-79,"errorMessage":"An error occured while carrying-out the handling. An invalid parameter has been used.","technicalInfo":"Invalid token presented, dossier: 44514"}Thu Nov 26 16:37:22 CET 2020java.lang.NullPointerException
+	at gui.window.config.ChooseBookYearJournalWindow.<init>(ChooseBookYearJournalWindow.java:39)
+	at gui.window.config.LoginWindow.open(LoginWindow.java:74)
+	at gui.window.main.MainWindow.initGUIAndConfig(MainWindow.java:81)
+	at gui.window.main.MainWindow.main(MainWindow.java:32)
+Thu Nov 26 17:00:21 CET 2020{"errorCode":-79,"errorMessage":"An error occured while carrying-out the handling. An invalid parameter has been used.","technicalInfo":"Invalid token presented, dossier: 44514"}Thu Nov 26 17:02:32 CET 2020{"errorCode":-79,"errorMessage":"An error occured while carrying-out the handling. An invalid parameter has been used.","technicalInfo":"Invalid token presented, dossier: 44514"}Thu Dec 17 13:35:51 CET 2020Client Starlet Productions Oct Ext NR 1Adress: , null   
+Info: booking account: 0; Vat type: 1; VAT nr:
+
+
+Client Aqtor NV - TOB Oct Ext NR 3Adress: Herman Teirlinckstraat 15, Oostakker BE
+Info: booking account: 700000; Vat type: 1; VAT nr:BE0426419720
+
+
+Client Orthopedie Van Haesendonck (OVH) Oct Ext NR 6Adress: L.Schreurstraat 69, Leuven BE
+Info: booking account: 700000; Vat type: 1; VAT nr:BE0434467354
+
+
+Client De Zeesnoepers Oct Ext NR 2Adress: Havenlaan 37, Oostende BE
+Info: booking account: 700100; Vat type: 1; VAT nr:BE0895.747.092
+
+
+Client LM Zorgshop Gent - HQ Oost-Vlaanderen Oct Ext NR 7Adress: Brabantdam 109, Gent BE
+Info: booking account: 700000; Vat type: 1; VAT nr:BE0501770508
+
+
+Client HMS hq Ouest Oct Ext NR 10Adress: 2 avenue des hauts de la chaume, Saint Benoit FR
+Info: booking account: 700100; Vat type: 4; VAT nr:FR30403324163
+
+
+Client Zorgpunt CV Assent Oct Ext NR 5Adress: Langerode 25, Assent BE
+Info: booking account: 700000; Vat type: 1; VAT nr:BE0537194314
+
+
+Client Medibloux SPRL Oct Ext NR 8Adress: Chauss�e de Namur 301, Gembloux BE
+Info: booking account: 700000; Vat type: 1; VAT nr:BE0715443096
+
+
+Client Goed Hulpmiddelen CVBA-SO Oct Ext NR 4Adress: Antwerpsesteenweg 263, Mechelen BE
+Info: booking account: 700000; Vat type: 1; VAT nr:BE0860548465
+
+
+Client Orthopedie Mestag Oct Ext NR 9Adress: Parvis Sainte-Alix 25, Woluwe Saint Pierre BE
+Info: booking account: 700000; Vat type: 1; VAT nr:BE0843124889
+
+
+------------------------------------------------------
+{"errorCode":-14,"errorMessage":"De gebruikte boekjaar periode bestaat niet in het boekjaar.","technicalInfo":"Unable to insert booking in dossier 3739.  Period unknown"}Error log, created upon failing of uploading this booking:
+Booking for Aqtor NV - TOBwith VAT: BE0426419720with ext Oct nr: 3 with number: 3
+date: 2/NOVEMBER/2020; expiry date: 2/DECEMBER/2020 perdiod: 202011
+reference: IOR20-05171
+total amount: 405.82 Euro
+
+Line;
+base amount: 382.85 Euro; vat amount: 22.97 Euro
+comment: IOR20-05171; Aqtor NV - TOB
+
+
+
+Booking for Goed Hulpmiddelen CVBA-SOwith VAT: BE0860548465with ext Oct nr: 4 with number: 4
+date: 2/NOVEMBER/2020; expiry date: 2/DECEMBER/2020 perdiod: 202011
+reference: PO0086117-Antwerpen
+total amount: 34.30 Euro
+
+Line;
+base amount: 32.36 Euro; vat amount: 1.94 Euro
+comment: PO0086117-Antwerpen; Goed Hulpmiddelen CVBA-SO
+
+
+
+Booking for Zorgpunt CV Assentwith VAT: BE0537194314with ext Oct nr: 5 with number: 5
+date: 2/NOVEMBER/2020; expiry date: 2/DECEMBER/2020 perdiod: 202011
+reference: 10023009-Apo Vanschoenwinkel
+total amount: 78.23 Euro
+
+Line;
+base amount: 73.80 Euro; vat amount: 4.43 Euro
+comment: 10023009-Apo Vanschoenwinkel; Zorgpunt CV Assent
+
+
+
+Booking for Orthopedie Van Haesendonck (OVH)with VAT: BE0434467354with ext Oct nr: 6 with number: 6
+date: 2/NOVEMBER/2020; expiry date: 17/NOVEMBER/2020 perdiod: 202011
+reference: 42100825
+total amount: 643.00 Euro
+
+Line;
+base amount: 606.60 Euro; vat amount: 36.40 Euro
+comment: 42100825; Orthopedie Van Haesendonck (OVH)
+
+
+
+Booking for LM Zorgshop Gent - HQ Oost-Vlaanderenwith VAT: BE0501770508with ext Oct nr: 7 with number: 7
+date: 2/NOVEMBER/2020; expiry date: 2/DECEMBER/2020 perdiod: 202011
+reference: Im-so-000244
+total amount: 297.48 Euro
+
+Line;
+base amount: 245.85 Euro; vat amount: 51.63 Euro
+comment: Im-so-000244; LM Zorgshop Gent - HQ Oost-Vlaanderen
+
+
+
+Booking for Zorgpunt CV Assentwith VAT: BE0537194314with ext Oct nr: 5 with number: 8
+date: 2/NOVEMBER/2020; expiry date: 2/DECEMBER/2020 perdiod: 202011
+reference: 100023033 Hubert Casneuf
+total amount: 269.03 Euro
+
+Line;
+base amount: 253.80 Euro; vat amount: 15.23 Euro
+comment: 100023033 Hubert Casneuf; Zorgpunt CV Assent
+
+
+
+Booking for Medibloux SPRLwith VAT: BE0715443096with ext Oct nr: 8 with number: 9
+date: 2/NOVEMBER/2020; expiry date: 2/DECEMBER/2020 perdiod: 202011
+reference: cde 28/10
+total amount: 38.80 Euro
+
+Line;
+base amount: 36.60 Euro; vat amount: 2.20 Euro
+comment: cde 28/10; Medibloux SPRL
+
+
+
+Booking for Orthopedie Mestagwith VAT: BE0843124889with ext Oct nr: 9 with number: 10
+date: 2/NOVEMBER/2020; expiry date: 17/NOVEMBER/2020 perdiod: 202011
+reference: Best 28/10 - Mestag
+total amount: 392.94 Euro
+
+Line;
+base amount: 370.70 Euro; vat amount: 22.24 Euro
+comment: Best 28/10 - Mestag; Orthopedie Mestag
+
+
+
+Booking for HMS hq Ouestwith VAT: FR30403324163with ext Oct nr: 10 with number: 11
+date: 2/NOVEMBER/2020; expiry date: 17/NOVEMBER/2020 perdiod: 202011
+reference: 191058-Chatellerault
+total amount: 226.80 Euro
+
+Line;
+base amount: 226.80 Euro; vat amount: 0.00 Euro
+comment: 191058-Chatellerault; HMS hq Ouest
+
+
+
+Thu Dec 17 13:44:34 CET 2020java.lang.ArrayIndexOutOfBoundsException: -1
+	at file.FileHandler.parseCSV(FileHandler.java:73)
+	at file.FileHandler.parseCSV(FileHandler.java:108)
+	at salestoaccountinglogic.SToAField.init(SToAField.java:84)
+	at salestoaccountinglogic.SToAConfig.init(SToAConfig.java:5)
+	at gui.window.main.MainWindow.initGUIAndConfig(MainWindow.java:67)
+	at gui.window.main.MainWindow.main(MainWindow.java:32)
+Thu Dec 17 13:44:47 CET 2020java.lang.ArrayIndexOutOfBoundsException: -1
+	at file.FileHandler.parseCSV(FileHandler.java:73)
+	at file.FileHandler.parseCSV(FileHandler.java:108)
+	at salestoaccountinglogic.SToAField.init(SToAField.java:84)
+	at salestoaccountinglogic.SToAConfig.init(SToAConfig.java:5)
+	at gui.window.main.MainWindow.initGUIAndConfig(MainWindow.java:67)
+	at gui.window.main.MainWindow.main(MainWindow.java:32)
+Thu Dec 17 15:29:34 CET 2020java.lang.NullPointerException
+	at file.FileHandler.cacheCSVMapping(FileHandler.java:116)
+	at salestoaccountinglogic.SToAField.init(SToAField.java:87)
+	at salestoaccountinglogic.SToAConfig.init(SToAConfig.java:14)
+	at gui.window.main.MainWindow.initGUIAndConfig(MainWindow.java:67)
+	at gui.window.main.MainWindow.main(MainWindow.java:32)
+Thu Dec 17 15:32:27 CET 2020java.lang.NullPointerException
+	at file.FileHandler.cacheCSVMapping(FileHandler.java:116)
+	at salestoaccountinglogic.SToAField.init(SToAField.java:90)
+	at salestoaccountinglogic.SToAConfig.init(SToAConfig.java:14)
+	at gui.window.main.MainWindow.initGUIAndConfig(MainWindow.java:67)
+	at gui.window.main.MainWindow.main(MainWindow.java:32)
+Thu Dec 17 15:33:08 CET 2020java.lang.NullPointerException
+	at file.FileHandler.cacheCSVMapping(FileHandler.java:116)
+	at salestoaccountinglogic.SToAField.init(SToAField.java:90)
+	at salestoaccountinglogic.SToAConfig.init(SToAConfig.java:14)
+	at gui.window.main.MainWindow.initGUIAndConfig(MainWindow.java:67)
+	at gui.window.main.MainWindow.main(MainWindow.java:32)
+Thu Dec 17 15:34:17 CET 2020java.lang.NullPointerException
+	at file.FileHandler.cacheCSVMapping(FileHandler.java:116)
+	at salestoaccountinglogic.SToAField.init(SToAField.java:90)
+	at salestoaccountinglogic.SToAConfig.init(SToAConfig.java:14)
+	at gui.window.main.MainWindow.initGUIAndConfig(MainWindow.java:67)
+	at gui.window.main.MainWindow.main(MainWindow.java:32)
+Thu Jul 08 18:09:12 CEST 2021------------------------------------------------------
+{"technicalInfo":"Unable to insert booking in dossier 44514 : \n (BuySellBooking:(BookyearKey:(Id:7) JournalKey:D0 DocumentSequenceNr:2 RelationIdentificationServiceData:(RelationKey:(Id:2113) externalRelationNr:1523) BookyearPeriodNr:202106 DocumentDate:Wed Jun 02 00:00:00 CEST 2021 ExpiryDate:Fri Jul 02 00:00:00 CEST 2021 Comment:Swiss Medical Shop Reference:Commande par Wolf - Swiss Medical Shop Amount:418.97 CurrencyCode:EUR ExchangeRate:1.0 PaymentMethod:0 BookingLines:[(AccountKey:700000 BaseAmount:418.97 VatCodeKey:CM VatAmount:0.0 Comment:Commande par Wolf - Swiss Medical Shop; Swiss Medical Shop CostCentreKey:null VatRecupPercentage:null IntrastatServiceData:null OverflowBookingServiceData:null)]) Attachements:())"}Error log, created upon failing of uploading this booking:
+Booking for Swiss Medical Shopwith VAT: CHE113575664 TVAwith ext Oct nr: 1523 with number: 2
+date: 2/JUNE/2021; expiry date: 2/JULY/2021 perdiod: 202106
+reference: Commande par Wolf - Swiss Medical Shop
+total amount: 418.97 Euro
+
+Line;
+base amount: 418.97 Euro; vat amount: 0.00 Euro
+comment: Commande par Wolf - Swiss Medical Shop; Swiss Medical Shop
+
+
+
+Fri Jul 09 15:23:51 CEST 2021Client Swiss Medical Shop Oct Ext NR 12Adress: Route du Remonfin 30, Le Bouveret CH
+Info: booking account: 700000; Vat type: 4; VAT nr:CHE-113.575.664 TVA
+
+
+------------------------------------------------------
+{"errorCode":-14,"errorMessage":"De gebruikte boekjaar periode bestaat niet in het boekjaar.","technicalInfo":"Unable to insert booking in dossier 3739.  Period unknown"}Error log, created upon failing of uploading this booking:
+Booking for Swiss Medical Shopwith VAT: CHE-113.575.664 TVAwith ext Oct nr: 12 with number: 2
+date: 2/JUNE/2021; expiry date: 2/JULY/2021 perdiod: 202106
+reference: Commande par Wolf - Swiss Medical Shop
+total amount: 418.97 Euro
+
+Line;
+base amount: 418.97 Euro; vat amount: 0.00 Euro
+comment: Commande par Wolf - Swiss Medical Shop; Swiss Medical Shop
+
+
+
+Mon Jul 12 11:19:10 CEST 2021Client Swiss Medical Shop Oct Ext NR 13Adress: Route du Remonfin 30, Le Bouveret CH
+Info: booking account: 700000; Vat type: 4; VAT nr:CHE-113.575.664TVA
+
+
+------------------------------------------------------
+{"errorCode":-14,"errorMessage":"De gebruikte boekjaar periode bestaat niet in het boekjaar.","technicalInfo":"Unable to insert booking in dossier 3739.  Period unknown"}Error log, created upon failing of uploading this booking:
+Booking for Swiss Medical Shopwith VAT: CHE-113.575.664TVAwith ext Oct nr: 13 with number: 3
+date: 2/JUNE/2021; expiry date: 2/JULY/2021 perdiod: 202106
+reference: Commande par Wolf - Swiss Medical Shop
+total amount: 418.97 Euro
+
+Line;
+base amount: 418.97 Euro; vat amount: 0.00 Euro
+comment: Commande par Wolf - Swiss Medical Shop; Swiss Medical Shop
+
+
+
+Mon Jul 12 12:12:47 CEST 2021------------------------------------------------------
+{"errorCode":-14,"errorMessage":"De gebruikte boekjaar periode bestaat niet in het boekjaar.","technicalInfo":"Unable to insert booking in dossier 3739.  Period unknown"}Error log, created upon failing of uploading this booking:
+Booking for Swiss Medical Shopwith VAT: CHE-113.575.664TVAwith ext Oct nr: 13 with number: 1
+date: 2/JUNE/2000; expiry date: 2/JULY/2000 perdiod: 200006
+reference: Commande par Wolf - Swiss Medical Shop
+total amount: 418.97 Euro
+
+Line;
+base amount: 418.97 Euro; vat amount: 0.00 Euro
+comment: Commande par Wolf - Swiss Medical Shop; Swiss Medical Shop
+
+
+
+Thu Aug 05 10:25:22 CEST 2021{"errorCode":-79,"errorMessage":"An error occured while carrying-out the handling. An invalid parameter has been used.","technicalInfo":"Invalid or expired dossiertoken presented for dossier : 3739 ;token : eyJhbGciOiJIUzI1NiJ9.eyJ1aWQiOiI2NDcxNyIsImxpZCI6IjEiLCJleHAiOiIxNjI4MTUxNzk2OTI5IiwiaWF0IjoiMTYyODE1MTE5NjkyOSIsImRpZCI6IjM3MzkiLCJ0aWQiOiJhY2Nlc3MiLCJjaWQiOiIxMjlhNDUxYy0xZjc5LTQ3MDItOGViZC0xNzQxNWVjZTEwMTQifQ.ZH21OFOAOloVWywFM5SAeGduH3DNEtGAiKbMlzRpl9A "}
