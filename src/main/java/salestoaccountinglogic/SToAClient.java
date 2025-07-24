@@ -271,6 +271,6 @@ public class SToAClient {
     // all fields that are filled when creating new client
     public enum ClientFields {
 
-        OctopusExternalID, Naam, StraatEnNummer, Postcode, Gemeente, LandCode, BTWNummer, IBANNummer, BICCODE, BookingAccount, NrOfExperitiationDays, Language, BTWPlichtigheid
+        OctopusExternalID, Naam, Contact, Telefoon, Email, StraatEnNummer, Postcode, Gemeente, LandCode, BTWNummer, IBANNummer, BICCODE, BookingAccount, NrOfExperitiationDays, Language, BTWPlichtigheid
     }
 }

@@ -67,6 +67,10 @@ public class EditClientWindow extends JPanel {
 
         // Name
         add(buildInputField("Naam", client.getName(), ClientFields.Naam));
+        //Contact
+        add(buildInputField("Contact",
+                client.getContactPerson(), ClientFields.Contact));
+        System.out.println(client.getContactPerson());
         // Adress
         add(buildInputField("Straat en Nummer", client.getStreetAndNr(),
                 ClientFields.StraatEnNummer));
@@ -81,6 +85,8 @@ public class EditClientWindow extends JPanel {
         // BTWNR
         add(buildInputField("BTW Nummer",
                 client.getVatNr(), ClientFields.BTWNummer));
+
+
         // nr of experiationDays
         add(buildInputField("Aantal Vervaldagen", client.getExpirationDays()
                 + "", ClientFields.NrOfExperitiationDays));
@@ -143,6 +149,10 @@ public class EditClientWindow extends JPanel {
     private void saveToClient(RelationServiceData client) {
         // name
         client.setName(inputClientFields.get(ClientFields.Naam).getText());
+
+        //Contact
+        client.setContactPerson(inputClientFields.get(ClientFields.Contact).getText());
+
         // Adress
         client.setStreetAndNr(inputClientFields
                 .get(ClientFields.StraatEnNummer).getText());

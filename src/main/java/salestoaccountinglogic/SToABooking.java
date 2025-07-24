@@ -41,8 +41,8 @@ public class SToABooking {
                     System.out.println(BookingLineFields.values()[i]);
                     System.out.println(fieldIsValid(BookingLineFields.values()[i],
                     row.getBookingLineField(BookingLineFields.values()[i])));
-                    
-            
+
+
             }
             if (!fieldIsValid(BookingLineFields.values()[i],
                     row.getBookingLineField(BookingLineFields.values()[i]))) {
@@ -69,6 +69,7 @@ public class SToABooking {
         if (vatEquals){
             return null;
         }
+
         String SFID = line.getBookingLineField(SToABooking.BookingLineFields.KlantID);
         String OctID = SToAClient.getExternalOctopusID(SFID) + "";
         //if client exist
@@ -79,6 +80,7 @@ public class SToABooking {
         logtext+= "the mapped oct ext id corresponds to name: " +SToAClient.getClientFromExtID(OctID).getName();
         logtext+="\n";
         RelationServiceData test=SToAClient.getClientByVATNr(importVAT);
+
         if(test!=null){
             logtext+= "the VAT from the booking line maps to the name: " + test.getName();
             logtext+="\n";
@@ -98,8 +100,8 @@ public class SToABooking {
         String OctID = SToAClient.getExternalOctopusID(SFID) + "";
         //if client exist
         RelationServiceData test=SToAClient.getClientByVATNr(importVAT);
-        
-        
+
+
         logtext += "SF ID: " + SFID + "SF mapped Oct ext ID: " + OctID ;
         if (SToAClient.getClientFromExtID(OctID).getRelationIdentificationServiceData().getRelationKey()!=null){
             logtext+=" SF mapped Oct internal ID: " + SToAClient.getClientFromExtID(OctID).getRelationIdentificationServiceData().getRelationKey().getId();
@@ -111,7 +113,7 @@ public class SToABooking {
             if (SToAClient.getClientByVATNr(importVAT).getRelationIdentificationServiceData().getRelationKey()!=null){
                 logtext+= " VAT mapped int Oct ID: " + SToAClient.getClientByVATNr(importVAT).getRelationIdentificationServiceData().getRelationKey().getId();
             }
-            
+
         }
         logtext+= "\n";
         System.out.println(logtext);
@@ -124,7 +126,7 @@ public class SToABooking {
 
         //DEBUG
         String logtext="";
-        
+
         // Booking id mapped to a booking line
         Map<Integer, BuySellBookingServiceData> bookings = new HashMap<>();
         int startBookingNr = AppConstants.getStartBookingNr();
@@ -137,7 +139,7 @@ public class SToABooking {
             String externalClientID = SToAClient.getExternalOctopusID(line
                     .getBookingLineField(BookingLineFields.KlantID));
             RelationIdentificationServiceData clientID = SToAClient.getClientFromExtID(externalClientID).getRelationIdentificationServiceData();
-            
+
 
             // first create a booking if none exists for this factuur nr
             // comment is client name
@@ -213,7 +215,7 @@ public class SToABooking {
         //DEBUG
         System.out.println("test");
         System.out.println(logtext);
-        
+
         return new ArrayList<>(sortedBookings.values());
     }
 

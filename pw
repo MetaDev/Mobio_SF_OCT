@@ -7,4 +7,27 @@ harald
 
 
 git access token
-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
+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
+
+klanten met fouten
+
+LVM Oleron 3187
+DCM Montchein 3160
+
+
+Nieuwe features
+Contactpersoon
+contact en emailadres
+
+
+IBAN meenemen en BIC genereren
+
+Checken als de Tel/emailIBAN ook geupdate worden in Octopus als ze aangepast zijn in SF
+
+Contact – Last ,Name contains : Aankoop – Achats – Purchase – Compra
+
+Als er 2 zijn, de eerste nemen
+
+
+synthese:
+IBAN, tel en email van SF steeds overschrijven naar Oct

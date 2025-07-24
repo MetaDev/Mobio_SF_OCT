@@ -146,73 +146,70 @@ public class SToAField {
     static Map<String, Boolean> VATcheckCache = new HashMap<>();
 
     public static boolean isBTWNumber(String BTWNr) {
-        //Search for numeric and alpha characters.
-        String new_BTWNr = toAlphaNum(BTWNr);
-        System.out.println(new_BTWNr);
-        if (new_BTWNr.length() < 2) {
+        String newBTWNr = toAlphaNum(BTWNr);
+        if (newBTWNr == null || newBTWNr.length() < 2) {
             return false;
         }
-        // X: a letter or digit; 9: a digit
-        String countryCode = new_BTWNr.substring(0, 2);
-        // 1 block of 10 digits (BE0999999999) or (BE1999999999) or
-        // (BE999999999)
-        if (countryCode.equals("BE")) {
-            return new_BTWNr.matches("^BE[0-1][0-9]{9}$")
-                    || new_BTWNr.matches("^BE[0-9]{9}$");
-        } // 1 block of 12 characters (NL999999999B99)
-        else if (countryCode.equals("NL")) {
-            return new_BTWNr.matches("^NL[0-9]{9}B[0-9]{2}$");
-        }// 1 block of 8 characters (DK99999999)
-        else if (countryCode.equals("DK")) {
-            return new_BTWNr.matches("^DK[0-9]{8}$");
-        } // 1 block of 9 digits (DE999999999)
-        else if (countryCode.equals("DE")) {
-            return new_BTWNr.matches("^DE[0-9]{9}$");
-        } // 1 block of 2 characters, 1 block of 9 digits (FRXX999999999)
-        else if (countryCode.equals("FR")) {
-            return new_BTWNr.matches("^FR[0-9A-Za-z]{2}[0-9]{9}$");
-        } // 1 block of 9 characters (ESX9999999X)
-        // The first and last characters may be alpha or numeric; but they may
-        // not both be numeric.
-        else if (countryCode.equals("ES")) {
-            return new_BTWNr.matches("^ES[A-Za-z][0-9]{7}[A-Za-z]$")
-                    || new_BTWNr.matches("^ES[0-9]{8}[A-Za-z]$")
-                    || new_BTWNr.matches("^ES[A-Za-z][0-9]{8}$");
-        } // 1 block of 8 digits LU99999999
-        else if (countryCode.equals("LU")) {
-            return new_BTWNr.matches("^LU[0-9]{8}$");
-        } // 12 characters
-        else if (countryCode.equals("SE")) {
-            return new_BTWNr.matches("^SE[0-9]{12}$");
-        }else if (countryCode.equals("AT")) {
-            return new_BTWNr.matches("^ATU[0-9]{8}$");
-        } 
-        else if (countryCode.equals("ES")) {
-            return new_BTWNr.matches("^SI[0-9]{8}$");
-        } //GB health authorities: HA then 3 digits
-        else if (countryCode.equals("HA")) {
-            return new_BTWNr.matches("^HA[0-9]{3}$");
-        } //GB standarad 9 digits GB999 9999 73
-        else if (countryCode.equals("GB")) {
-            return new_BTWNr.matches("^GB[0-9]{11}$");
-        }
-        //CHE 9 numeric digits plus TVA/MWST/IVA
-        else if (countryCode.equals("CH")) {
-            return new_BTWNr.matches("^CHE[0-9]{9}$");
-        } else if (countryCode.equals("IT")) {
-            return new_BTWNr.matches("^IT[0-9]{11}$");
-        } else if (countryCode.equals("PL")) {
-            return new_BTWNr.matches("^PL[0-9]{10}$");
-        } else if (countryCodeMapping.containsValue(getCountryCodeFromBTWNr(new_BTWNr))) {
-            if (!AppConstants.BTWFormatNotSupportedMessage) {
-                OKNotificationWindow.openError("Country code found: " + getCountryCodeFromBTWNr(BTWNr) + " but the BTW format is not supported, contact developper.", true);
-                AppConstants.BTWFormatNotSupportedMessage = true;
-            }
+
+        // Controle op 'PARTICULIER' code
+        if (newBTWNr.equalsIgnoreCase(AppConstants.particulierCode)) {
             return true;
-        } // particulier so no BTW number, but it can't be empty
-        else {
-            return isBTWNrParticulier(BTWNr);
         }
+
+        String countryCode = newBTWNr.substring(0, 2).toUpperCase();
+
+        switch (countryCode) {
+            case "BE":
+                return newBTWNr.matches("^BE[0-1][0-9]{9}$") || newBTWNr.matches("^BE[0-9]{9}$");
+            case "NL":
+                return newBTWNr.matches("^NL[0-9]{9}B[0-9]{2}$");
+            case "DK":
+                return newBTWNr.matches("^DK[0-9]{8}$");
+            case "DE":
+                return newBTWNr.matches("^DE[0-9]{9}$");
+            case "FR":
+                return newBTWNr.matches("^FR[0-9A-Za-z]{2}[0-9]{9}$");
+            case "ES":
+                return newBTWNr.matches("^ES[A-Za-z][0-9]{7}[A-Za-z]$")
+                        || newBTWNr.matches("^ES[0-9]{8}[A-Za-z]$")
+                        || newBTWNr.matches("^ES[A-Za-z][0-9]{8}$");
+            case "LU":
+                return newBTWNr.matches("^LU[0-9]{8}$");
+            case "SE":
+                return newBTWNr.matches("^SE[0-9]{12}$");
+            case "AT":
+                return newBTWNr.matches("^ATU[0-9]{8}$");
+            case "SI":
+                return newBTWNr.matches("^SI[0-9]{8}$");
+            case "GB":
+                return newBTWNr.matches("^GB[0-9]{9}$") || newBTWNr.matches("^GB[0-9]{12}$");
+            case "HA": // GB health authority
+                return newBTWNr.matches("^HA[0-9]{3}$");
+            case "CH":
+                return newBTWNr.matches("^CHE[0-9]{9}$");
+            case "IT":
+                return newBTWNr.matches("^IT[0-9]{11}$");
+            case "PL":
+                return newBTWNr.matches("^PL[0-9]{10}$");
+            default:
+                // Indien landcode gekend maar geen regex gedefinieerd
+                if (countryCodeMapping.containsValue(getCountryCodeFromBTWNr(newBTWNr))) {
+                    if (!AppConstants.BTWFormatNotSupportedMessage) {
+                        OKNotificationWindow.openError("Country code found: " + getCountryCodeFromBTWNr(BTWNr)
+                                + " but the BTW format is not supported. Contact the developer.", true);
+                        AppConstants.BTWFormatNotSupportedMessage = true;
+                    }
+                    return true; // aanvaard het, met waarschuwing
+                }
+                // Particulier fallback (indien geen geldige countrycode)
+                return isBTWNrParticulier(BTWNr);
+        }
+    }
+
+
+
+    public static boolean isBTWNrParticulier(String BTWNr) {
+        return BTWNr != null && BTWNr.trim().equalsIgnoreCase(AppConstants.particulierCode);
     }
 
     public static Date parseDate(String s) {
@@ -223,11 +220,6 @@ public class SToAField {
             return null;
         }
     }
-
-    public static boolean isBTWNrParticulier(String BTWNr) {
-        return BTWNr.equals(AppConstants.particulierCode);
-    }
-
 
 
 

@@ -35,7 +35,6 @@ public class Example {
         String dossierToken = "dossierToken_example"; // String | dossierToken
         try {
             List<ProductGroupServiceData> result = apiInstance.getProductgroups(dossierId, dossierToken);
-            System.out.println(result);
         } catch (ApiException e) {
             System.err.println("Exception when calling ProductgroupsApi#getProductgroups");
             System.err.println("Status code: " + e.getCode());
