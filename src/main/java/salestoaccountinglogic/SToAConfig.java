@@ -16,24 +16,10 @@ public static void init(){
 	SToAClient.init();
 }
  public static String findExecPath(){
-        String path = "";
-        try {
-            path = FileHandler.class
-                    .getProtectionDomain()
-                    .getCodeSource()
-                    .getLocation()
-                    .toURI()
-                    .getPath();
-            String[] filePath = Arrays.copyOfRange(path.split("/"), 0, path.split("/").length - 1);
-            while (filePath.length > 1 && !filePath[filePath.length - 1].contains("CSVtoOct")) {
-                filePath = Arrays.copyOfRange(filePath, 0, filePath.length - 1);
-            }
-            path=String.join("/", filePath);
-        } catch (URISyntaxException ex) {
-            Logger.getLogger(FileHandler.class.getName()).log(Level.SEVERE, null, ex);
-            OKNotificationWindow
-                            .openError("There was a problem opening the config folder, maybe you changed the name of a folder?", false);
-        }
-        return path;
+     return System.getProperty("user.dir");
+//            Logger.getLogger(FileHandler.class.getName()).log(Level.SEVERE, null, ex);
+//            OKNotificationWindow
+//                            .openError("There was a problem opening the config folder, maybe you changed the name of a folder?", false);
+
     }
 }

@@ -67,10 +67,7 @@ public class EditClientWindow extends JPanel {
 
         // Name
         add(buildInputField("Naam", client.getName(), ClientFields.Naam));
-        //Contact
-        add(buildInputField("Contact",
-                client.getContactPerson(), ClientFields.Contact));
-        System.out.println(client.getContactPerson());
+
         // Adress
         add(buildInputField("Straat en Nummer", client.getStreetAndNr(),
                 ClientFields.StraatEnNummer));
@@ -141,6 +138,7 @@ public class EditClientWindow extends JPanel {
         // BIC
         add(buildInputField("BIC Code Nummer", client.getBicCode(),
                 ClientFields.BICCODE));
+        //TODO email and telephone
     }
 
     /*
@@ -151,7 +149,7 @@ public class EditClientWindow extends JPanel {
         client.setName(inputClientFields.get(ClientFields.Naam).getText());
 
         //Contact
-        client.setContactPerson(inputClientFields.get(ClientFields.Contact).getText());
+//        client.setContactPerson(inputClientFields.get(ClientFields.Contact).getText());
 
         // Adress
         client.setStreetAndNr(inputClientFields
@@ -208,8 +206,7 @@ public class EditClientWindow extends JPanel {
         int result = JOptionPane.showConfirmDialog(null, this,
                 "Please fill all client fields.", JOptionPane.OK_CANCEL_OPTION);
         if (result == JOptionPane.OK_OPTION) {
-            // save changed data from user to client
-            saveToClient(client);
+
             // check if client with new saved data is valid
             if (!SToAClient.clientIsValid(client)) {
                 OKNotificationWindow
@@ -217,6 +214,8 @@ public class EditClientWindow extends JPanel {
                                 + "Please check if validated fields like country code and VAT number don't contain any leading or trailing spaces.", false);
                 return;
             }
+            // save changed data from user to client
+            saveToClient(client);
             // add modified client 
             SToAClient.addNewOrEditedClient(client);
         }
@@ -227,8 +226,7 @@ public class EditClientWindow extends JPanel {
         int result = JOptionPane.showConfirmDialog(null, this,
                 "Please fill all client fields.", JOptionPane.OK_CANCEL_OPTION);
         if (result == JOptionPane.OK_OPTION) {
-            // save changed data from user to client
-            saveToClient(client);
+
             // check if client with new saved data is valid
             if (!SToAClient.clientIsValid(client)) {
                 OKNotificationWindow
@@ -236,6 +234,8 @@ public class EditClientWindow extends JPanel {
                                 + "Please check if validated fields like country code and VAT number don't contain any leading or trailing spaces.", false);
                 return;
             }
+            // save changed data from user to client
+            saveToClient(client);
 
             // add new ID mapping
             SToAClient.addNewClientMapping(model.getRows().get(row)
@@ -268,6 +268,10 @@ public class EditClientWindow extends JPanel {
                 rowData.getClientField(ClientFields.NrOfExperitiationDays),
                 rowData.getClientField(ClientFields.Language),
                 rowData.getClientField(ClientFields.BTWPlichtigheid), "", "");
+        if (client.getRelationIdentificationServiceData().getExternalRelationId() == 0) {
+            client.getRelationIdentificationServiceData()
+                    .setExternalRelationId(SToAClient.getValidExternalID());
+        }
 
         loadFromClient(client);
         // open input box for new client

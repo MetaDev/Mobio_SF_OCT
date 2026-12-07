@@ -190,7 +190,7 @@ public class SToAClient {
     }
 
     public static void addNewClientMapping(String importID,
-            RelationServiceData client) {
+                                           RelationServiceData client) {
         // insert new intended mapping
         clientsMapping.put(importID, client.getRelationIdentificationServiceData().getExternalRelationId() + "");
         newClientsMapping.put(importID, client.getRelationIdentificationServiceData().getExternalRelationId() + "");
@@ -241,7 +241,7 @@ public class SToAClient {
     // all mapped clients are saved in map so overwrite
     public static void saveClientMapping() {
         FileHandler.flushCSVMapping(clientsMapping, new String[]{"ClientID",
-            "OctopusExternalClientID"}, AppUtil.mergeFileNameAndFolderName(
+                "OctopusExternalClientID"}, AppUtil.mergeFileNameAndFolderName(
                 AppConstants.clientMapFile, AppConstants.configDir));
     }
 

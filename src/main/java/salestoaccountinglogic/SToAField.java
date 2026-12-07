@@ -52,9 +52,14 @@ public class SToAField {
         BoekingBedragInclBTW, BTW6Total, BTW6Amount, BTW21Total, BTW21Amount, ShippingAndHandlingVATCode
     }
 
-    public enum VATLiability {
 
-        ParticulierBelgium, ParticulierEurope, CorporationBelgium, CorporationEurope
+    public enum VATLiability {
+        ParticulierBelgium,
+        ParticulierEurope,
+        ParticulierOutsideEU,
+        CorporationBelgium,
+        CorporationEurope,
+        CorporationOutsideEU
     }
 
     // Specifieer de taal van de relatie : 0 - Nederlands , 1 - Frans , 2 -
@@ -88,6 +93,8 @@ public class SToAField {
         vatLiabilityNameMapping
                 .put("7", VATLiability.ParticulierBelgium.name());
         vatLiabilityNameMapping.put("8", VATLiability.ParticulierEurope.name());
+        vatLiabilityNameMapping.put("6", VATLiability.CorporationOutsideEU.name());
+        vatLiabilityNameMapping.put("9", VATLiability.ParticulierOutsideEU.name());
 
         // map English country name to ISO-2 letter Country Code
         System.out.println(AppUtil
@@ -155,7 +162,10 @@ public class SToAField {
         if (newBTWNr.equalsIgnoreCase(AppConstants.particulierCode)) {
             return true;
         }
-
+        // Andorrees belastingnummer, bijvoorbeeld F003417Y of F-003417-Y.
+        if (newBTWNr.matches("(?i)[ACDEFGLOPU][0-9]{6}[A-Z]")) {
+            return true;
+        }
         String countryCode = newBTWNr.substring(0, 2).toUpperCase();
 
         switch (countryCode) {
@@ -281,6 +291,12 @@ public static boolean BIC_is_valid(String BICstr){
      */
     // return BTWplichtigheid based on BTWnumber
     public static String getBTWPlichtigheid(String BTWNr, String countryName) {
+
+        String countryCode = getCountryCodeFromCountryName(countryName);
+
+        if ("AD".equals(countryCode)) {
+            return isBTWNrParticulier(BTWNr) ? "9" : "6";
+        }
         // particulier
         if (isBTWNrParticulier(BTWNr)) {
             // belg

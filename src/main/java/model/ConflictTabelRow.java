@@ -33,7 +33,6 @@ public class ConflictTabelRow {
 		bookingLineFields[field.ordinal()] = value;
 	}
 
-	// TODO use new set method everywhere
 	public ConflictTabelRow(String[] line, double BoekingBedragExclBTW) {
 		importFields = line;
 		this.modifiedColumns = new int[line.length + 1];
@@ -81,6 +80,9 @@ public class ConflictTabelRow {
 				BTWCode = CacheModel.getVatCodes().keySet()
 						.toArray(new String[] {})[0];
 			this.modifiedColumns[BookingLineFields.BTWCode.ordinal()] = 1;
+		}
+		if ("AD".equals(getBookingLineField(BookingLineFields.LandCode))) {
+			BTWCode = "";
 		}
 		bookingLineFields[BookingLineFields.BTWCode.ordinal()] = BTWCode;
 		String bookingAccount = SToAField

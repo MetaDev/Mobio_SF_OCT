@@ -12,11 +12,17 @@ import java.util.Map;
 import java.util.Set;
 import java.util.logging.Level;
 import java.util.logging.Logger;
+import java.util.logging.Logger;
+import java.util.logging.Level;
+
 
 import javax.swing.table.DefaultTableModel;
 
+
+
 import salestoaccountinglogic.SToABooking;
 import salestoaccountinglogic.SToABooking.BookingLineFields;
+import salestoaccountinglogic.SToAClient;
 import salestoaccountinglogic.SToAField;
 import salestoaccountinglogic.SToAField.ImportFields;
 
@@ -24,7 +30,7 @@ import salestoaccountinglogic.SToAField.ImportFields;
  * Store here: alle rows with conflicts
  * currently selected booking and field
  * whether all bookings are showed or not
- * 
+ *
  */
 public class ConflictTabelModel extends DefaultTableModel {
 
@@ -39,6 +45,8 @@ public class ConflictTabelModel extends DefaultTableModel {
     public ConflictTabelModel(String[] columnNames) {
         super(columnNames, 0);
         this.nrOfColumns = columnNames.length;
+
+
     }
 
     public void setRowSelected(int row) {
@@ -61,11 +69,16 @@ public class ConflictTabelModel extends DefaultTableModel {
     public boolean isRowSelected(int row) {
         return selectedRow[row] == 1;
     }
+    private static final Logger log = Logger.getLogger(ConflictTabelModel.class.getName());
 
     public void updateClientMapping() {
         for (ConflictTabelRow row : rows) {
             row.updateClientMapping();
+
+            String raw = row.getBookingLineField(BookingLineFields.KlantID);
+
         }
+
         fireTableDataChanged();
     }
 
@@ -81,7 +94,7 @@ public class ConflictTabelModel extends DefaultTableModel {
     // clone all bookings in here
     // build conflict table rows based on import
     public void setAllRows(List<String[]> allRows) {
-      
+
         // something went wrong with parsing csv
         if (allRows == null || allRows.isEmpty()) {
             OKNotificationWindow
@@ -92,7 +105,7 @@ public class ConflictTabelModel extends DefaultTableModel {
         if (allRows.get(0).length != ImportFields.values().length) {
             OKNotificationWindow
                     .openError("Something went wrong when filling the table with data from the csv file.\n"
-                            + "Your csv has the wrong number of columns. Namely" + allRows.get(0).length + 
+                            + "Your csv has the wrong number of columns. Namely" + allRows.get(0).length +
                             "and expected was: " + ImportFields.values().length, false);
             return;
         }
@@ -108,14 +121,13 @@ public class ConflictTabelModel extends DefaultTableModel {
 
                 String bookingNr = line[ImportFields.FactuurNummer.ordinal()];
                 //check if two !=0 VAT amounts
-               
+
                 //when the shipping vat code is 6 add shipping to 6 idem 21 and 0
                 int shippingVTA = Integer.parseInt(line[ImportFields.ShippingAndHandlingVATCode.ordinal()]);
                 double shippingAmount =0;
                 double TotalVATShipping=0;
                 double VAT6Total =0;
                 double VAT21Total =0;
-                //TODO check whether the amoount or total is used to check for vat type
                 double VAT6Only=0;
                 double VAT21Only=0;
 
@@ -126,22 +138,22 @@ public class ConflictTabelModel extends DefaultTableModel {
                     VAT21Total = SToAField.parseDouble(line[ImportFields.BTW21Total.ordinal()]);
                     TotalVATShipping=SToAField.parseDouble(line[ImportFields.BoekingBedragInclBTW.ordinal()]);
                     shippingAmount = SToAField.parseDouble(line[ImportFields.ShippingAndHandlingAmount.ordinal()]);
-                    
+
                 } catch (NumberFormatException | ParseException ex) {
                     Logger.getLogger(ConflictTabelModel.class.getName()).log(Level.SEVERE, null, ex);
                 }
                 VAT6Total+= shippingVTA==6 ? shippingAmount:0;
                 VAT21Total+= shippingVTA==21 ? shippingAmount:0;
-                
+
                 //If the line contains both 6 and 21 BTW amounts, split in two lines
                 if (VAT6Only != 0 && VAT21Only != 0) {
-                    
+
                     String[] line6BTW = line.clone();
                     line6BTW[ImportFields.BTW21Amount.ordinal()] = "0,00";
                     line6BTW[ImportFields.BTW21Total.ordinal()] = "0,00";
                     newRow = new ConflictTabelRow(line6BTW, VAT6Total);
                     newRows.add(newRow);
-                    
+
                     String[] line21BTW = line.clone();
                     line21BTW[ImportFields.BTW6Amount.ordinal()] = "0,00";
                     line21BTW[ImportFields.BTW6Total.ordinal()] = "0,00";
@@ -161,6 +173,7 @@ public class ConflictTabelModel extends DefaultTableModel {
                 }
 
             }
+
         }
 
         this.rows = newRows;

@@ -137,4 +137,6 @@ public class AppUtil {
 		FileHandler.appendToFile(AppUtil.mergeFileNameAndFolderName(
 				AppConstants.logFile, AppConstants.logDir), logText);
 	}
+
+
 }

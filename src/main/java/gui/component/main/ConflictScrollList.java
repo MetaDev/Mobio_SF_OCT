@@ -2,6 +2,7 @@ package gui.component.main;
 
 import gui.component.custom.ConflictTableComboBoxCellEditor;
 import gui.component.custom.OKCancelNotificationWindow;
+import gui.component.custom.OKNotificationWindow;
 import gui.window.client.EditClientWindow;
 import gui.window.client.ExistingClientWindow;
 
@@ -104,11 +105,16 @@ public class ConflictScrollList extends JPanel {
 								.getBookingLineField(
 										BookingLineFields.BTWNummer)) != null) {
 							//alert user of duplicate vat number
-							if (!OKCancelNotificationWindow
-									.open("A client whit this VAT number already exists, if you want to link with it,"
+							//Do not allow new client
+							OKNotificationWindow
+									.openWarning("A client whit this VAT number already exists, if you want to link with it,"
 											+ " choose from RECENTLY LINKED or PREVIOUSLY EXISTING.\n"
-											+ "Do you wish to continue?"))
-								return;
+											+ " Youn cannot create a new client with same VAT, edit this client through PREVIOUSLY EXISTING -> EDIT CLIENT"
+
+											,false);
+							//Stop here
+							return;
+
 						}
 						// open a client edit window filled with row info
 						new EditClientWindow().open(parent, row, column, model);

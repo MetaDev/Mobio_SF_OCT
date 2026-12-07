@@ -48,9 +48,11 @@ public class WSACache1 extends WSAcces {
             RelationsApi relationsApi = new RelationsApi();
             // The null argumenst are optional search parameters  
             System.out.println(AppConstants.dossierID + " "+ dossierToken);
-            List<RelationServiceData> relationServiceDataArray = relationsApi.getRelations(AppConstants.dossierID, dossierToken, 0, 0, "", "");
+            List<RelationServiceData> relationServiceDataArray = relationsApi.getRelations(AppConstants.dossierID, dossierToken, null, null, null, null);
             for (RelationServiceData relation : relationServiceDataArray) {
-                if (relation.getClient()) {
+                //warning TODO keep non-clients out
+                //download all clients/leveranciers not to copy, an external id
+                if (relation.getClient()){
                     octClients.add(relation);
                 }
             }

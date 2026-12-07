@@ -37,13 +37,7 @@ public class SToABooking {
 
     public static boolean isImportRowValid(ConflictTabelRow row) {
         for (int i = 0; i < BookingLineFields.values().length; i++) {
-                if (row.getBookingLineField(BookingLineFields.LandCode).equals("CH")){
-                    System.out.println(BookingLineFields.values()[i]);
-                    System.out.println(fieldIsValid(BookingLineFields.values()[i],
-                    row.getBookingLineField(BookingLineFields.values()[i])));
 
-
-            }
             if (!fieldIsValid(BookingLineFields.values()[i],
                     row.getBookingLineField(BookingLineFields.values()[i]))) {
                 return false;
@@ -213,7 +207,6 @@ public class SToABooking {
 
         }
         //DEBUG
-        System.out.println("test");
         System.out.println(logtext);
 
         return new ArrayList<>(sortedBookings.values());
