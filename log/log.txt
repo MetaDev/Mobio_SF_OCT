@@ -714,4 +714,199 @@ comment: Commande par Wolf - Swiss Medical Shop; Swiss Medical Shop
 
 
 
-Thu Aug 05 10:25:22 CEST 2021{"errorCode":-79,"errorMessage":"An error occured while carrying-out the handling. An invalid parameter has been used.","technicalInfo":"Invalid or expired dossiertoken presented for dossier : 3739 ;token : eyJhbGciOiJIUzI1NiJ9.eyJ1aWQiOiI2NDcxNyIsImxpZCI6IjEiLCJleHAiOiIxNjI4MTUxNzk2OTI5IiwiaWF0IjoiMTYyODE1MTE5NjkyOSIsImRpZCI6IjM3MzkiLCJ0aWQiOiJhY2Nlc3MiLCJjaWQiOiIxMjlhNDUxYy0xZjc5LTQ3MDItOGViZC0xNzQxNWVjZTEwMTQifQ.ZH21OFOAOloVWywFM5SAeGduH3DNEtGAiKbMlzRpl9A "}
+Thu Aug 05 10:25:22 CEST 2021{"errorCode":-79,"errorMessage":"An error occured while carrying-out the handling. An invalid parameter has been used.","technicalInfo":"Invalid or expired dossiertoken presented for dossier : 3739 ;token : eyJhbGciOiJIUzI1NiJ9.eyJ1aWQiOiI2NDcxNyIsImxpZCI6IjEiLCJleHAiOiIxNjI4MTUxNzk2OTI5IiwiaWF0IjoiMTYyODE1MTE5NjkyOSIsImRpZCI6IjM3MzkiLCJ0aWQiOiJhY2Nlc3MiLCJjaWQiOiIxMjlhNDUxYy0xZjc5LTQ3MDItOGViZC0xNzQxNWVjZTEwMTQifQ.ZH21OFOAOloVWywFM5SAeGduH3DNEtGAiKbMlzRpl9A "}Thu Oct 02 17:30:02 CEST 2025java.lang.NullPointerException: Cannot invoke "java.util.List.iterator()" because "csv" is null
+	at file.FileHandler.cacheCSVMapping(FileHandler.java:144)
+	at salestoaccountinglogic.SToAClient.init(SToAClient.java:180)
+	at salestoaccountinglogic.SToAConfig.init(SToAConfig.java:16)
+	at gui.window.main.MainWindow.initGUIAndConfig(MainWindow.java:66)
+	at gui.window.main.MainWindow.main(MainWindow.java:32)
+Fri Nov 07 14:32:58 CET 2025------------------------------------------------------
+{"errorCode":-14,"errorMessage":"De gebruikte boekjaar periode bestaat niet in het boekjaar.","technicalInfo":"Unable to insert booking in dossier 44514.  Period unknown"}Error log, created upon failing of uploading this booking:
+Booking for Association Pharmaceutique Belge-Algemene Pharmaceutische Bond /APBwith VAT: BE0406.753.266with ext Oct nr: 2725 with number: 10590
+date: 28/MAY/2024; expiry date: 27/JUNE/2024 perdiod: 202405
+reference: cde 17/05 Christophe
+total amount: 170,40 Euro
+
+Line;
+base amount: 170,40 Euro; vat amount: 0,00 Euro
+comment: cde 17/05 Christophe; LVM Oleron - CONFORT MEDICAL OLERON
+
+
+
+Fri Nov 07 14:47:22 CET 2025------------------------------------------------------
+{"errorCode":-15,"errorMessage":"De gebruikte boekjaar periode is niet meer toegankelijk voor nieuwe boekingen.","technicalInfo":"Unable to insert booking in dossier 44514.  bookyear period nr is protected"}Error log, created upon failing of uploading this booking:
+Booking for Orvita hq Saint Maur des Fosses - Orvimed with VAT: FR77820099455with ext Oct nr: 52 with number: 10590
+date: 26/MAY/2025; expiry date: 10/JUNE/2025 perdiod: 202505
+reference: B2B Order - ORD08763 - 20250516
+total amount: 348,25 Euro
+
+Line;
+base amount: 348,25 Euro; vat amount: 0,00 Euro
+comment: B2B Order - ORD08763 - 20250516; Orvita hq Saint Maur des Fosses - Orvimed
+
+
+
+Fri Feb 20 10:54:41 CET 2026Client Sanitätshaus Böge GmbH HQ Oct Ext NR 4Adress: Landstraße 66, Haan DE
+Info: booking account: 700500; Vat type: 4; VAT nr:DE271794520
+
+
+Client Sanitätshaus Müllenheim GmbH HQ - Braunschweig 38116 Oct Ext NR 6Adress: Saarbrückener Str. 44, Braunschweig DE
+Info: booking account: 700500; Vat type: 4; VAT nr:DE142024066
+
+
+Client Sanitätshaus Niehoff GmbH & Co. KG HQ Oct Ext NR 3Adress: Domhof 9, Meppen DE
+Info: booking account: 700500; Vat type: 4; VAT nr:DE225135310
+
+
+Client Sanitätshaus Schulz HQ - Herdecke 58313 Oct Ext NR 5Adress: Hauptstraße 29, Herdecke DE
+Info: booking account: 700500; Vat type: 4; VAT nr:DE281608395
+
+
+------------------------------------------------------
+{"errorCode":-110,"errorMessage":"De gebruikte ISO landcode is onbekend","technicalInfo":"Unable to insert or update relation in dossier 45135.  Unknown ISO Country code   ."}
+Error log, created upon failing of uploading this relation:
+Client Starlet Productions Oct Ext NR 2Adress: , null   
+Info: booking account: 0; Vat type: 1; VAT nr:
+
+
+Booking for Sanitätshaus Niehoff GmbH & Co. KG HQwith VAT: DE225135310with ext Oct nr: 3 with number: 2
+date: 10/FEBRUARY/2026; expiry date: 12/MARCH/2026 perdiod: 202602
+reference: Email 12.01.2026
+total amount: 288,05 Euro
+
+Line;
+base amount: 288,05 Euro; vat amount: 0,00 Euro
+comment: Email 12.01.2026; Sanitätshaus Niehoff GmbH & Co. KG HQ
+
+
+
+Booking for Sanitätshaus Böge GmbH HQwith VAT: DE271794520with ext Oct nr: 4 with number: 3
+date: 10/FEBRUARY/2026; expiry date: 12/MARCH/2026 perdiod: 202602
+reference: 251504516
+total amount: 54,51 Euro
+
+Line;
+base amount: 54,51 Euro; vat amount: 0,00 Euro
+comment: 251504516; Sanitätshaus Böge GmbH HQ
+
+
+
+Booking for Sanitätshaus Schulz HQ - Herdecke 58313with VAT: DE281608395with ext Oct nr: 5 with number: 4
+date: 10/FEBRUARY/2026; expiry date: 12/MARCH/2026 perdiod: 202602
+reference: mail Fiskal-Steinke
+total amount: 274,99 Euro
+
+Line;
+base amount: 274,99 Euro; vat amount: 0,00 Euro
+comment: mail Fiskal-Steinke; Sanitätshaus Schulz HQ - Herdecke 58313
+
+
+
+Booking for Sanitätshaus Müllenheim GmbH HQ - Braunschweig 38116with VAT: DE142024066with ext Oct nr: 6 with number: 5
+date: 10/FEBRUARY/2026; expiry date: 12/MARCH/2026 perdiod: 202602
+reference: Lager - 079701/Scharf
+total amount: 3130,19 Euro
+
+Line;
+base amount: 3130,19 Euro; vat amount: 0,00 Euro
+comment: Lager - 079701/Scharf; Sanitätshaus Müllenheim GmbH HQ - Braunschweig 38116
+
+
+
+Fri Feb 20 10:58:58 CET 2026------------------------------------------------------
+{"errorCode":-38,"errorMessage":"Het opgegeven dagboek is ongeldig.","technicalInfo":"Unable to insert booking in dossier 45135.  Wrong journal type"}Error log, created upon failing of uploading this booking:
+Booking for Sanitätshaus Niehoff GmbH & Co. KG HQwith VAT: DE225135310with ext Oct nr: 3 with number: 2
+date: 10/FEBRUARY/2026; expiry date: 12/MARCH/2026 perdiod: 202602
+reference: Email 12.01.2026
+total amount: 288,05 Euro
+
+Line;
+base amount: 288,05 Euro; vat amount: 0,00 Euro
+comment: Email 12.01.2026; Sanitätshaus Niehoff GmbH & Co. KG HQ
+
+
+
+Booking for Sanitätshaus Böge GmbH HQwith VAT: DE271794520with ext Oct nr: 4 with number: 3
+date: 10/FEBRUARY/2026; expiry date: 12/MARCH/2026 perdiod: 202602
+reference: 251504516
+total amount: 54,51 Euro
+
+Line;
+base amount: 54,51 Euro; vat amount: 0,00 Euro
+comment: 251504516; Sanitätshaus Böge GmbH HQ
+
+
+
+Booking for Sanitätshaus Schulz HQ - Herdecke 58313with VAT: DE281608395with ext Oct nr: 5 with number: 4
+date: 10/FEBRUARY/2026; expiry date: 12/MARCH/2026 perdiod: 202602
+reference: mail Fiskal-Steinke
+total amount: 274,99 Euro
+
+Line;
+base amount: 274,99 Euro; vat amount: 0,00 Euro
+comment: mail Fiskal-Steinke; Sanitätshaus Schulz HQ - Herdecke 58313
+
+
+
+Booking for Sanitätshaus Müllenheim GmbH HQ - Braunschweig 38116with VAT: DE142024066with ext Oct nr: 6 with number: 5
+date: 10/FEBRUARY/2026; expiry date: 12/MARCH/2026 perdiod: 202602
+reference: Lager - 079701/Scharf
+total amount: 3130,19 Euro
+
+Line;
+base amount: 3130,19 Euro; vat amount: 0,00 Euro
+comment: Lager - 079701/Scharf; Sanitätshaus Müllenheim GmbH HQ - Braunschweig 38116
+
+
+
+Fri Feb 20 10:59:40 CET 2026------------------------------------------------------
+{"errorCode":-14,"errorMessage":"De gebruikte boekjaar periode bestaat niet in het boekjaar.","technicalInfo":"Unable to insert booking in dossier 45135.  Period unknown"}Error log, created upon failing of uploading this booking:
+Booking for Sanitätshaus Niehoff GmbH & Co. KG HQwith VAT: DE225135310with ext Oct nr: 3 with number: 3
+date: 10/FEBRUARY/2026; expiry date: 12/MARCH/2026 perdiod: 202602
+reference: Email 12.01.2026
+total amount: 288,05 Euro
+
+Line;
+base amount: 288,05 Euro; vat amount: 0,00 Euro
+comment: Email 12.01.2026; Sanitätshaus Niehoff GmbH & Co. KG HQ
+
+
+
+Booking for Sanitätshaus Böge GmbH HQwith VAT: DE271794520with ext Oct nr: 4 with number: 4
+date: 10/FEBRUARY/2026; expiry date: 12/MARCH/2026 perdiod: 202602
+reference: 251504516
+total amount: 54,51 Euro
+
+Line;
+base amount: 54,51 Euro; vat amount: 0,00 Euro
+comment: 251504516; Sanitätshaus Böge GmbH HQ
+
+
+
+Booking for Sanitätshaus Schulz HQ - Herdecke 58313with VAT: DE281608395with ext Oct nr: 5 with number: 5
+date: 10/FEBRUARY/2026; expiry date: 12/MARCH/2026 perdiod: 202602
+reference: mail Fiskal-Steinke
+total amount: 274,99 Euro
+
+Line;
+base amount: 274,99 Euro; vat amount: 0,00 Euro
+comment: mail Fiskal-Steinke; Sanitätshaus Schulz HQ - Herdecke 58313
+
+
+
+Booking for Sanitätshaus Müllenheim GmbH HQ - Braunschweig 38116with VAT: DE142024066with ext Oct nr: 6 with number: 6
+date: 10/FEBRUARY/2026; expiry date: 12/MARCH/2026 perdiod: 202602
+reference: Lager - 079701/Scharf
+total amount: 3130,19 Euro
+
+Line;
+base amount: 3130,19 Euro; vat amount: 0,00 Euro
+comment: Lager - 079701/Scharf; Sanitätshaus Müllenheim GmbH HQ - Braunschweig 38116
+
+
+
+Mon Dec 07 13:54:18 CET 2026java.lang.NullPointerException: Cannot invoke "java.util.Map.keySet()" because the return value of "model.CacheModel.getAllBookYearsMappedToJournals()" is null
+	at gui.window.config.ChooseBookYearJournalWindow.<init>(ChooseBookYearJournalWindow.java:39)
+	at gui.window.config.LoginWindow.open(LoginWindow.java:74)
+	at gui.window.main.MainWindow.initGUIAndConfig(MainWindow.java:81)
+	at gui.window.main.MainWindow.main(MainWindow.java:32)

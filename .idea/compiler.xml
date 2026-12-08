@@ -6,6 +6,7 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+        <module name="SFtoOct" />
         <module name="Mobio_SF_Oct" />
       </profile>
     </annotationProcessing>
@@ -13,6 +14,7 @@
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="Mobio_SF_Oct" options="-Xlint:all -J-Xss4m" />
+      <module name="SFtoOct" options="-Xlint:all -J-Xss4m" />
     </option>
   </component>
 </project>

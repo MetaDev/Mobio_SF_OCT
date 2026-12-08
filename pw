@@ -5,24 +5,29 @@ harald test:
 harald@D05000000
 harald
 
+factuurnummer 2509476
 
 git access token
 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
 
-klanten met fouten
 
-LVM Oleron 3187
-DCM Montchein 3160
+kunnen alle ext id verwijderd worden van leveranciers zonder probleem?
+Voor aankoop dagboek
+alles op 0 zetten
 
 
 Nieuwe features
-Contactpersoon
-contact en emailadres
+
+TODO
+
+NIeuwe velden in fields en mapping, zie gpt
+telefoon en email valideren
+
+IBAN meenemenen uit import lijn
+
+SF contacts: bookkeeping
 
 
-IBAN meenemen en BIC genereren
-
-Checken als de Tel/emailIBAN ook geupdate worden in Octopus als ze aangepast zijn in SF
 
 Contact – Last ,Name contains : Aankoop – Achats – Purchase – Compra
 

@@ -35,7 +35,6 @@ public class Example {
         String dossierToken = "dossierToken_example"; // String | dossierToken
         try {
             List<VatCodeServiceData> result = apiInstance.getVatCodes(dossierId, dossierToken);
-            System.out.println(result);
         } catch (ApiException e) {
             System.err.println("Exception when calling VatCodesApi#getVatCodes");
             System.err.println("Status code: " + e.getCode());
